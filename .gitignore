@@ -1,35 +1,28 @@
-
+# Build outputs
 bin/
 obj/
 out/
 
-
+# Visual Studio settings files
 .vs/
 *.user
 *.suo
 
-
+# Log files
 *.log
 
-
+# Database files
 *.db
 *.mdf
 *.ldf
 
-
+# Publish and distribution folders
 publish/
 dist/
 
-
+# System-generated files
 Thumbs.db
 .DS_Store
 
-
-appsettings*.json
-
-
-.idea/
-
-
-wwwroot/lib/
-wwwroot/dist/
+# Application settings files
+appsettings*.*
